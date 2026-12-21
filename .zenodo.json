@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20161: Grand Challenges in Nutrition, Micronutrient Fortification, and Sustainable Diet Affordability",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20161: Grand Challenges in Nutrition (le Coutre, Front. Nutrition 2014)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "nutrition",
+    "food-security",
+    "public-health",
+    "hlth-20161"
+  ]
+}
